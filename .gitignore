@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+streamlit_debug.txt
+image_test.py
+test_app.py
+.DS_Store
